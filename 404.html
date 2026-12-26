@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TAG-CHAIN</title>
+    <link rel="canonical" href="https://tag-chain.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tag Chain: 3D-гра «У квача» в браузері на українських локаціях" />
+    <meta property="og:description" content="Тікай або доганяй. Без реєстрації." />
+    <meta property="og:image" content="https://tag-chain.pages.dev/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta http-equiv="refresh" content="0; url=https://tag-chain.pages.dev/" />
+    <script>
+      // The game moved to https://tag-chain.pages.dev/. Keep any subpath, the query string
+      // (?c= challenge links, utm_*) and the hash.
+      ;(function () {
+        var p = location.pathname
+        var i = p.toLowerCase().indexOf('/tag-chain/')
+        var sub = i >= 0 ? p.slice(i + '/tag-chain'.length) : '/'
+        if (sub === '/index.html') sub = '/'
+        if (sub.charAt(0) !== '/') sub = '/' + sub
+        location.replace('https://tag-chain.pages.dev' + sub + location.search + location.hash)
+      })()
+    </script>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #122145; color: #fff; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+      a { color: #ffd23f; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>TAG-CHAIN</h1>
+      <p>Гра переїхала на нову адресу.<br />The game has moved to a new address.</p>
+      <p><a id="go" href="https://tag-chain.pages.dev/">Відкрити гру / Open the game</a></p>
+    </main>
+    <script>
+      document.getElementById('go').href = 'https://tag-chain.pages.dev/' + location.search + location.hash
+    </script>
+  </body>
+</html>
